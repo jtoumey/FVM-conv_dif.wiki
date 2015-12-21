@@ -18,3 +18,5 @@
 
 * [Functions, Subroutines, and Modules](http://www.cs.mtu.edu/~shene/COURSES/cs201/NOTES/F90-Subprograms.pdf)
 
+* [Handling modules with your makefile](http://lagrange.mechse.illinois.edu/f90_mod_deps/)
+

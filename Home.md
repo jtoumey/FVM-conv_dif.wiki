@@ -2,6 +2,8 @@
 
 ### File I/O
 
+* [Readloop in F90](https://books.google.com/books?id=Z8fgBwAAQBAJ&pg=PA96&lpg=PA96&dq=readloop+fortran&source=bl&ots=5UPSMzZdOp&sig=4fSs8e9TRQiOee2ED37H0pc_3KU&hl=en&sa=X&ved=0ahUKEwjBjoiJyuvJAhXEdR4KHdkGCuEQ6AEIMjAD#v=onepage&q=readloop%20fortran&f=false)
+
 * [Reading files with multiple pieces of data per line](http://www.cs.mtu.edu/~shene/COURSES/cs201/NOTES/chap02/read-1.html)
 
 * [Reading files and format descriptors](http://www.oc.nps.edu/~bird/oc3030_online/fortran/io/io.html)
@@ -20,3 +22,4 @@
 
 * [Handling modules with your makefile](http://lagrange.mechse.illinois.edu/f90_mod_deps/)
 
+* [Modules for dynamic array allocation](https://web.stanford.edu/class/me200c/tutorial_90/09_modules.html)

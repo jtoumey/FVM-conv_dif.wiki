@@ -25,3 +25,7 @@
 * [Handling modules with your makefile](http://lagrange.mechse.illinois.edu/f90_mod_deps/)
 
 * [Modules for dynamic array allocation](https://web.stanford.edu/class/me200c/tutorial_90/09_modules.html)
+
+### General
+
+* [Excellent lecture: "Advanced Fortran 90"](http://www.sdsc.edu/~tkaiser/f90.html)

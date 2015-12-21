@@ -10,6 +10,8 @@
 
 * [Strategy for handling EOF](http://www.cs.mtu.edu/~shene/COURSES/cs201/NOTES/chap04/iostatus.html)
 
+* [Another EOF test method](http://stackoverflow.com/questions/6713278/how-to-check-for-eof-eol-with-stream-i-o-in-fortran)
+
 * [Files with unknown length and EOF](http://stackoverflow.com/questions/6260009/read-numbers-following-a-keyword-into-an-array-in-fortran-90-from-a-text-file)
 
 * [Basic I/O](http://www.obliquity.com/computer/fortran/io.html)

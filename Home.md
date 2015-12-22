@@ -29,3 +29,5 @@
 ### General
 
 * [Excellent lecture: "Advanced Fortran 90"](http://www.sdsc.edu/~tkaiser/f90.html)
+
+* [OOP with F90: Bugs](http://www.cs.rpi.edu/~szymansk/OOF90/bugs.html)

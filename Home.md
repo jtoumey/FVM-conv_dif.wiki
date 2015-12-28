@@ -18,6 +18,8 @@
 
 * [INDEX intrinsic function](https://gcc.gnu.org/onlinedocs/gfortran/INDEX-intrinsic.html)
 
+* [General I/O](http://www.ucs.cam.ac.uk/docs/course-notes/unix-courses/archived/archived-fortran-courses/Fortran/files/paper_10.pdf)
+
 ### Program structure
 
 * [Functions, Subroutines, and Modules](http://www.cs.mtu.edu/~shene/COURSES/cs201/NOTES/F90-Subprograms.pdf)

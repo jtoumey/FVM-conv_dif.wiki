@@ -20,6 +20,8 @@
 
 * [General I/O](http://www.ucs.cam.ac.uk/docs/course-notes/unix-courses/archived/archived-fortran-courses/Fortran/files/paper_10.pdf)
 
+* [Reading and testing each record](http://stackoverflow.com/questions/2813502/reading-input-files-in-fortran)
+
 ### Program structure
 
 * [Functions, Subroutines, and Modules](http://www.cs.mtu.edu/~shene/COURSES/cs201/NOTES/F90-Subprograms.pdf)

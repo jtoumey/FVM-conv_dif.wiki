@@ -37,3 +37,9 @@
 * [OOP with F90: Bugs](http://www.cs.rpi.edu/~szymansk/OOF90/bugs.html)
 
 * [Numerical Methods for Atmospheric Sciences](http://www.rsmas.miami.edu/personal/miskandarani/Courses/MSC321/)
+
+# Derive Types (data structures)
+
+* [Derived Types Intro](http://people.ds.cam.ac.uk/nmm1/fortran/paper_09.pdf)
+
+* [Derived Types (similar)](http://kiwi.atmos.colostate.edu/fortran/docs/fortran2012.key-8.pdf)

@@ -1,0 +1,1 @@
+* [Multiple series from several columns in one file](http://stackoverflow.com/questions/16073232/gnuplot-plotting-a-file-with-4-columns-all-on-y-axis)

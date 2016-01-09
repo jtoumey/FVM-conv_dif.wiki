@@ -38,7 +38,7 @@
 
 * [Numerical Methods for Atmospheric Sciences](http://www.rsmas.miami.edu/personal/miskandarani/Courses/MSC321/)
 
-# Derive Types (data structures)
+### Derived Types (data structures)
 
 * [Derived Types Intro](http://people.ds.cam.ac.uk/nmm1/fortran/paper_09.pdf)
 
